@@ -36,7 +36,7 @@
     #t_3_1.titulo-segundo.mb-4
       h2 3.1 Bases para segmentar mercados de consumo masivo
     
-    p.mb-4 Con el proceso de segmentación se procura que la empresa tenga que definir qué mercado está en capacidad de atender utilizando todos sus recursos. Para hacer este proceso se deben identificar cuáles son esas variables que tiene que manipular para definir ese mercado, eso no quiere decir que no pueda usar los demás; esto depende de su apalancamiento en recursos, tanto humanos, financieros o de producción. Entre las principales variables a atender están las geográficas, demográficas, psicográficas y conductuales.
+    p.mb-4 Con el proceso de segmentación se procura que la empresa tenga que definir qué mercado está en capacidad de atender utilizando todos sus recursos. Para hacer este proceso se deben identificar cuáles son esas variables que tiene que manipular para definir ese mercado, eso no quiere decir que no pueda usar los demás; esto depende de su apalancamiento en recursos, tanto humanos, financieros o de producción. Entre las principales variables para atender están las geográficas, demográficas, psicográficas y conductuales.
     p.mb-4 En el siguiente recurso se precisan aspectos relacionados con cada una de ellas:
     
     .row.fondo_.align-items-center.p-3(data-aos="fade-down")
@@ -73,7 +73,7 @@
                     img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img59.svg', alt='')
                 .col-lg
                   h4.left Conductual
-                  p.left La variable conductual divide a los compradores en segmentos basados en sus conocimientos, actitudes, usos o respuestas a la utilización de uno o la respuesta frente a un determinado artículo producto. Las empresas utilizan esta segmentación a través de la conducta del consumidor, pues su manera de comprar generaría nuevos segmentos. Se puede segmentar teniendo en cuenta:
+                  p.left La variable conductual divide a los compradores en segmentos basados en sus conocimientos, actitudes, usos o respuestas a la utilización de uno o las respuestas frente a un determinado producto. Las empresas utilizan esta segmentación a través de la conducta del consumidor, pues su manera de comprar generaría nuevos segmentos. Se puede segmentar teniendo en cuenta:
                   .row.justify-content-center.align-items-center
                     .col-lg-12
                       ul.lista-ul.left
@@ -132,14 +132,12 @@
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-8.mb-lg-0
         .bloque-texto-f.color-secundario.pt-4.px-5
-          .bloque-texto-f__comillas
-            i.fas.fa-quote-left
-            i.fas.fa-quote-right
-          .row.justify-content-center.align-items-center.mb-2
+          
+          .row.mb-2
             .col-lg-11.mb-lg-0
               P.bloque-texto-f__texto(data-aos="fade-left") Un mercado meta consiste en un conjunto de compradores que comparten necesidades o características comunes que la empresa decide atender.
-              .bloque-texto-f__autor.mb-3
-                p.mb-0.text-right.pe-5 (Kotler y Armstrong, 2013).  
+              .bloque-texto-f__autor.mb-3.text-cus
+                p.mb-0 (Kotler y Armstrong, 2013).  
                                                                               
     p.mb-5 A continuación, se presentan  las diferentes maneras de atender el mercado objetivo:
 
@@ -179,7 +177,7 @@
               .row
                 .col-lg
                   h4 Investigar el mercado
-                  p Para ver qué oferta podremos dar al público seleccionado, se desarrollan entrevistas informales con grupos de consumidores para entender motivaciones, actitudes y comportamientos, a través de un cuestionario. Incluyendo:
+                  p Para determinar qué oferta podremos dar al público seleccionado, se desarrollan entrevistas informales con grupos de consumidores para entender motivaciones, actitudes y comportamientos, a través de un cuestionario. Incluyendo:
                   ul.lista-ul.left
                     li.d-flex.mb-1
                       i.fas.fa-circle-check

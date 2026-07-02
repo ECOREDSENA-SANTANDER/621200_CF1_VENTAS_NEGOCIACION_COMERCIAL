@@ -125,7 +125,7 @@
             .col-12.mb-4
               .bg5.p-1 
                 h4.text-center.mb-0 Mercado mayorista
-          p.mb-4.text-center En este tipo de mercado es donde se venden mercaderías al por mayor y en grandes cantidades. Allí acuden, generalmente, los intermediarios y distribuidores a comprar en cantidad los productos que después han de revender a otros comerciantes, a precios mayores y caprichosamente elevados.
+          p.mb-4.text-center En este tipo de mercado es donde se venden mercaderías al por mayor y en grandes cantidades. Allí acuden, generalmente, los intermediarios y distribuidores a comprar en cantidad los productos que después han de revender a otros comerciantes, a precios mayores.
       .col-lg-6.col-md-6.mb-4
         .overflow-hidden.h-100.bg-color-6.p-4.br-20
           img.img-a.img-t.mb-4(src='@/assets/curso/temas/img43.svg', alt='tema2')

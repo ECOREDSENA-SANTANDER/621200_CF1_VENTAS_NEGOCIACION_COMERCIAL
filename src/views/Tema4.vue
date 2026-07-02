@@ -14,7 +14,7 @@
             :style="{'background-image': `url(${require('@/assets/curso/temas/img64.png')})`}"
           )
           .bloque-texto-g__texto.p-4
-            p.mb-0 Cuando se realiza una investigación para obtener una información del mercado, se hace necesario conocer la manera cómo se obtiene dicha información, llamada recolección de datos. Luego de definido se procede a realizar el trabajo de campo que implica la selección, capacitación y supervisión de las personas que reúnen los datos. Se debe tener en cuenta que el trabajo de campo depende de la modalidad de la recolección de los datos: observación, entrevistas telefónicas, personales, por correo o electrónicas, encuestas.
+            p.mb-0 Cuando se realiza una investigación para obtener una información del mercado, se hace necesario conocer la manera cómo se obtiene dicha información, llamada recolección de datos. Luego de definirlo, se procede a realizar el trabajo de campo que implica la selección, capacitación y supervisión de las personas que reúnen los datos. Se debe tener en cuenta que el trabajo de campo depende de la modalidad de la recolección de los datos: observación, entrevistas telefónicas, personales, por correo o electrónicas, encuestas.
     separador
     #t_4_1.titulo-segundo.mb-4
       h2 4.1 Técnicas
@@ -37,12 +37,12 @@
         img.img-a.img-t(src='@/assets/curso/temas/img65.svg', alt='tema1')
 
     .row.justify-content-center.align-items-center.mb-5
-      .col-lg-4
+      .col-sm-12.col-lg-8
         .titulo-sexto.color-secundario.mb-5
           h5 Figura 13. 
           | Técnicas de recolección de información
         img.mb-3(src='@/assets/curso/temas/img66.svg', alt='En la figura se presenta un diagrama que enuncia los diferentes métodos para recolectar datos: entrevistas personales, entrevistas telefónicas, cuestionarios, observación, encuestas online, focus group y paneles online.')
-        figcaption Nota. Tomada de QuestionPro: https://www.questionpro.com/blog/es/recoleccion-de-datos-para-investigacion/
+        
 
     .row.justify-content-center.align-items-center
       .col-lg-12

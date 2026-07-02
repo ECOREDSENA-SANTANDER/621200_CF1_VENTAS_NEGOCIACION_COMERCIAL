@@ -13,7 +13,7 @@
         .col-lg-8.col-md-12.col-12.mb-4
           p.mb-4(data-aos="fade-left") El mercadeo o #[em marketing] involucra el cómo hacer coincidir el producto o marca de una empresa con lo que quiere el mercado o los consumidores para, de esta manera, generar ventas y rentabilidad. Esto quiere decir que, de acuerdo con el mercado, la empresa puede modificar el diseño del producto, estructurar precios, promociones, buscar canales para hacer llegar la marca a los clientes, comunicar todos los beneficios y atributos, además de llegar a nuevos consumidores. 
           .cajon.color-secundario.p-4.mb-4
-            p.mb-0 De acuerdo con Kotler y Armstrong (2013, p. 35), el mercadeo es un “proceso mediante el cual las empresas crean valor para sus clientes y generan fuertes relaciones con ellos para, en reciprocidad, captar valor de los clientes”. Igualmente, Stanton et al, (2007, p. 9) manifiestan que el “concepto de #[em marketing] hace hincapié en la orientación al cliente y en la coordinación de las actividades de #[em marketing] para alcanzar los objetivos de desempeño de la organización”.
+            p.mb-0 De acuerdo con Kotler y Armstrong (2013, p. 35), el mercadeo es un “proceso mediante el cual las empresas crean valor para sus clientes y generan fuertes relaciones con ellos para, en reciprocidad, captar valor de los clientes”. Igualmente, Stanton et al. (2007, p. 9) manifiestan que el “concepto de #[em marketing] hace hincapié en la orientación al cliente y en la coordinación de las actividades de #[em marketing] para alcanzar los objetivos de desempeño de la organización”.
           p.mb-0(data-aos="fade-left") Por tanto, se puede decir que el mercadeo es una serie de procesos y actividades que busca conocer las necesidades de los consumidores para influir en sus gustos y deseos mediante técnicas y estrategias, ofreciendo bienes y servicios que le generen un valor agregado y le dejen una experiencia. 
 
 
@@ -21,7 +21,7 @@
       #t_1_1.titulo-segundo.mb-4
         h2 1.1 Comprender el mercado y al cliente
 
-      p.mb-4 Para que una empresa o un emprendimiento tenga probabilidades de éxito y beneficios debe entender las necesidades de los clientes, y para el logro de esta información se debe realizar una investigación al cliente para entregarle los productos mediante la comercialización y el desarrollo de tácticas de venta para los clientes de su mercado sobre la base de una información fiable y precisa. 
+      p.mb-4 Para que una empresa o un emprendimiento tenga probabilidades de éxito y beneficios debe entender las necesidades de los clientes. Para obtener esta información, se debe realizar una investigación del cliente para entregarle los productos mediante la comercialización y el desarrollo de tácticas de venta para los clientes de su mercado sobre la base de una información fiable y precisa.  
       p.mb-4(data-aos="fade-left") Según QuestiónPro (2021), tener esa información lograda mediante la investigación de mercados permitirá, entre otros aspectos:     
       
       .row.justify-content-center.mb-4
@@ -82,7 +82,7 @@
             li.d-flex 
               .lista-ol--cuadro__vineta
                 span 5
-              p.mb-0 #[b Intercambios y relaciones,] es el acto de obtener de alguien un objeto deseado, ofreciéndole algo a cambio. Mercados, corresponde al conjunto de todos los compradores reales y potenciales de un producto o servicio.
+              p.mb-0 #[b Intercambios y relaciones,] es el acto de obtener de alguien un objeto deseado, ofreciéndole algo a cambio.
             li.d-flex.mb-4
               .lista-ol--cuadro__vineta
                 span 6
@@ -134,8 +134,9 @@
               .bloque-texto-b.color-secundario.p-4
                 .bloque-texto-b__texto.ps-3
                   i.fas.fa-quote-left
-                  p.mb-0  … cualquier bien que se ofrezca a un mercado para su atención, adquisición, uso o consumo, y que podría satisfacer un deseo o una necesidad. Mientras que el servicio la define como la actividad, beneficio o satisfacción que se ofrece por una venta, que básicamente es intangible y no tiene como resultado la posesión de algo (p. 224). 
-                  i.fas.fa-quote-right
+                  p.mb-0  … cualquier bien que se ofrezca a un mercado para su atención, adquisición, uso o consumo, y que podría satisfacer un deseo o una necesidad. Mientras que el servicio la define como la actividad, beneficio o satisfacción que se ofrece por una venta, que básicamente es intangible y no tiene como resultado la posesión de algo
+                  i.fas.fa-quote-right.mx-1 
+                  p.mb-0.px-1 (p. 224).
           p.mb-3 El propósito de toda empresa es que sus productos sean reconocidos en el mercado; es decir, que el producto se convierta en una #[b marca], que según la SIC (2021), “es una categoría de signo distintivo que identifica los productos o servicios de una empresa o empresario”.
 
       p.mb-5(data-aos="fade-left") El producto y servicio generan una serie de beneficios y atributos que la marca utiliza para posicionarse en un mercado generando valor agregado. 
@@ -220,7 +221,7 @@
             h5 Figura 2. 
             | Niveles de producto
           img.img-a.img-t.mb-2(src='@/assets/curso/temas/img8.svg', alt='La figura presenta 3 rectángulos, en el más pequeño se lee producto básico, el rectángulo mediano contiene al pequeño y además se lee producto tangible: nombre de la marca, estilo/diseño, calidad, envase y embalaje; el rectángulo más grande contiene a los otros dos y se lee producto aumentado: instalación, mantenimiento, financiación, entrega, servicio postventa y garantía.')
-          figcaption Nota. Tomada de Santesmases, Valderrey y Sánchez. (2014)
+          figcaption Nota. Tomada de Santesmases, Valderrey y Sánchez (2014). 
 
       .row.justify-content-center.align-items-center
         .col-lg-8.col-md-12.col-12.mb-4
@@ -317,7 +318,7 @@
                         .col-lg-12
                           .p-4
                             img.img-a.img-t(src='@/assets/curso/temas/img11.svg', alt='La grafica presenta la grafica de una línea recta sobre un plano cartesiano, que se crea con puntos donde la cantidad aumenta (eje X), y el precio disminuye (eje Y)')
-                          figcaption Nota. Tomada de Goñi (2008).
+                          figcaption Nota. Adaptada de Goñi (2008).
               .row.justify-content-center.align-items-center.mb-4(titulo="Importancia")
                 .col-lg-11
                   .row.justify-content-center
@@ -456,7 +457,7 @@
 
       .row.justify-content-center.align-items-center.mb-2
         .col-lg-8.col-md-12.col-12.mb-4
-          p.mb-4(data-aos="fade-left") Imaginarse una fábrica entregando todos los productos que vende directamente a los compradores, sobre todo los productos de consumo masivo como alimentos, productos de aseo entre otros, sin barreras geográficas, resultaría casi imposible. El papel de los intermediarios del canal de distribución consiste en transformar los volúmenes de bienes que fabrican los productores en pequeñas cantidades que a los consumidores les es más fácil adquirir. Por tanto, la función de llevar los productos desde el lugar de producción hasta el cliente final se conoce como distribución.
+          p.mb-4(data-aos="fade-left") Imaginar una fábrica entregando todos los productos que vende directamente a los compradores, sobre todo los productos de consumo masivo como alimentos, productos de aseo entre otros, sin barreras geográficas, resultaría casi imposible. El papel de los intermediarios del canal de distribución consiste en transformar los volúmenes de bienes que fabrican los productores en pequeñas cantidades que a los consumidores les es más fácil adquirir. Por tanto, la función de llevar los productos desde el lugar de producción hasta el cliente final se conoce como distribución.
           .cajon.color-secundario.p-5.mb-4
             p.mb-0 La distribución se encarga de llevar los productos hasta el consumidor final o los usuarios de negocios.
         .col-lg-4.col-md-7.col-7.mb-4
@@ -497,7 +498,7 @@
                       span Ir al sitio
                       i.fas.fa-file-download
       
-      p.mb-4(data-aos="fade-left") Para cumplir la labor de distribución la empresa dispone de:
+      p.mb-4(data-aos="fade-left") Para cumplir la labor de distribución, la empresa dispone de:
       
       .row.justify-content-center.mb-4
         .col-lg-4.col-md-6.mb-4(data-aos="fade-right")
@@ -639,7 +640,7 @@
         .col-lg-8
           img(src="@/assets/curso/temas/img26.svg", alt="El diagrama presenta los siguientes conceptos: -Intermediarios: Mayoristas y minorista -Agentes intermediarios: Comisionistas y agentes vendedores. Diferente a posesión -Logísticos outsourcing: transportes, almacenamiento, bancos y agencias de publicidad. Facilitadores de tareas.").img250
 
-      p.mb-4(data-aos="fade-left") Puede haber canales en los que intervengan todos estos elementos o solo algunos; este sería el caso de la tienda que compra a una fábrica para vender al consumidor.
+      p.mb-4(data-aos="fade-left") Puede haber canales en los que intervengan todos estos elementos o solo algunos. Este sería el caso de la tienda que compra a una fábrica para vender al consumidor.
 
       .row.justify-content-center.mb-4
         .col-lg-4.col-md-7.col-7.pe-lg-0.mb-lg-0.mb-4(data-aos="fade-left")
@@ -745,7 +746,7 @@
         .col-lg-4.col-md-7.col-7.mb-4
           img.img-a.img-t(src='@/assets/curso/temas/img32.png', alt='tema1')
         .col-lg-8.col-md-12.col-12.mb-4
-          p.mb-4(data-aos="fade-left") Las empresas deben definir el número de miembros del canal que utilizará en cada nivel. De acuerdo con Kotler y Armstrong (2013, p. 335), existen tres estrategias de distribución: intensiva, exclusiva y selectiva:
+          p.mb-4(data-aos="fade-left") Las empresas deben definir el número de miembros del canal que utilizarán en cada nivel. De acuerdo con Kotler y Armstrong (2013, p. 335), existen tres estrategias de distribución: intensiva, exclusiva y selectiva:
           ul.lista-ul(data-aos="fade-right")
             li.d-flex.mb-1
               i.fas.fa-circle-check
@@ -771,7 +772,7 @@
 
       .row.justify-content-center.align-items-center
         .col-lg-8.col-md-12.col-12.mb-4
-          p.mb-4(data-aos="fade-left") Son coeficientes que miden el desempeño de un canal, además de ser herramientas que se obtienen del resultado de una razón entre dos o más cifras o variables que dan una interpretación de lo que ha sucedido en un periodo de tiempo determinado, para proyectar la gestión de la empresa en el futuro. 
+          p.mb-4(data-aos="fade-left") Son indicadores que miden el desempeño de un canal, además de ser herramientas que se obtienen del resultado de una razón entre dos o más cifras o variables que dan una interpretación de lo que ha sucedido en un periodo de tiempo determinado, para proyectar la gestión de la empresa en el futuro. 
           p.mb-4(data-aos="fade-right") Los siguientes son los indicadores para medir los canales de distribución:
           .bg-color-2.p-4
             ul.lista-ul
@@ -918,7 +919,7 @@
             h5 Figura 11. 
             | Proceso de la comunicación 
           img.mb-4(src="@/assets/curso/temas/img37.svg", alt="La figura presenta un diagrama que describe el  proceso de la comunicación: el emisor emite un mensaje en un código específico, este mensaje es enviado por un canal o medio hasta el receptor, quien recibe el mensaje y lo descodifica, para luego hacer una retroalimentación al emisor. En medio del proceso se tienen en cuento el ruido que puede afectar el proceso.").img250
-          figcaption Nota. Tomada de Monferrer (2013).
+          figcaption Nota. Adaptada de Monferrer (2013).
 
       p.mb-4(data-aos="fade-left") Para que la empresa pueda comunicarse con su mercado debe utilizar diversas herramientas que hacen efectivo el mensaje que quiere hacer llegar. Kotler y Armstrong (2014), proponen las siguientes herramientas:
 
