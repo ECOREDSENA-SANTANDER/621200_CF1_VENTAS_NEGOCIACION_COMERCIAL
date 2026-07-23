@@ -54,7 +54,7 @@
               .row.justify-content-between.align-items-center
                 .col.mb-3.mb-sm-0
                   h4.mb-3.text-white #[b Técnica de recolección de datos]
-                  p.mb-2.text-white Se pueden consultar de manera detallada los diferentes métodos de recolección de datos. Para consultarlo acceda a la Carpeta de anexos. 
+                  p.mb-2.text-white Se invita al aprendiz a consultar el siguiente material sobre las técnicas de recolección de información, con el propósito de fortalecer la comprensión de los métodos e instrumentos utilizados para obtener datos confiables en procesos de investigación y análisis de mercados. Este recurso permitirá reconocer las características, aplicaciones y ventajas de las principales técnicas de recolección de información, facilitando la selección de la más adecuada según los objetivos del estudio. 
                 .col-lg-auto.pe-lg-5
                   a.boton.color-acento-botones(:href="obtenerLink('/downloads/Documento_tecnica_de_recoleccion_de_datos.pdf')" target="_blank")
                     span Descargar

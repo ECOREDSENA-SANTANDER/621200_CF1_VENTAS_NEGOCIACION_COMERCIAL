@@ -14,12 +14,12 @@
             :style="{'background-image': `url(${require('@/assets/curso/temas/img39.png')})`}"
           )
           .bloque-texto-g__texto.p-4
-            p.mb-0 Se entiende el mercado como un grupo de compradores y vendedores de un bien en particular o servicio. Al respecto, economipedia indica que “el mercado es un proceso que opera cuando hay personas que actúan como compradores y otras como vendedores de bienes y servicios, generando la acción del intercambio”. 
+            p.mb-0 Se entiende el mercado como el conjunto de compradores y vendedores que interactúan para realizar el intercambio de bienes y servicios. De acuerdo con Fernández Valiñas (2002), el concepto de mercado puede definirse desde diferentes enfoques, según el objetivo con el que se estudie, lo que permite clasificarlo de acuerdo con características como el tipo de demanda, el tipo de consumo, los productos o el ámbito geográfico.
     separador
     #t_2_1.titulo-segundo.mb-4
       h2 2.1 Tipos de mercados
     
-    p.mb-4 Dependiendo del enfoque en el cual se ubiquen los mercados de acuerdo con Fernández (2009), tienen los siguientes tipos:
+    p.mb-4 Dependiendo del enfoque en el cual se ubiquen los mercados de acuerdo con  Fernández Valiñas, R. (2002). Segmentación de mercados.
     
     .row.justify-content-center.align-items-center
       .col-lg-8
@@ -133,7 +133,7 @@
             .col-12.mb-4
               .bg-color-7.p-1 
                 h4.text-center.mb-0 Mercado minorista
-          p.mb-4.text-center.text-white Llamados también de retail o menudeo, donde se venden en pequeñas cantidades directamente a los consumidores. Una nueva modalidad de este tipo de mercados se tiene en los supermercados, los que constituyen grandes cadenas u organizaciones que mueven ingentes capitales. En aquellos se estila el "autoservicio", es decir, que el mismo consumidor elige los artículos que va a comprar, eliminándose el empleado dependiente y al pequeño comerciante que solía interactuar directamente con el cliente.
+          p.mb-4.text-center.text-white Llamados también de #[i retail] o menudeo, donde se venden en pequeñas cantidades directamente a los consumidores. Una nueva modalidad de este tipo de mercados se tiene en los supermercados, los que constituyen grandes cadenas u organizaciones que mueven ingentes capitales. En aquellos se estila el "autoservicio", es decir, que el mismo consumidor elige los artículos que va a comprar, eliminándose el empleado dependiente y al pequeño comerciante que solía interactuar directamente con el cliente.
 
     separador
     #t_2_4.titulo-segundo.mb-5
@@ -238,7 +238,7 @@
       .py-3.py-md-4.bg26.px-3(titulo="Segmentación")
         .row.justify-content-center.p-4
           .col-lg-12.col-md-12
-            p.mb-4 Es el proceso de dividir un mercado en grupos de clientes potenciales con necesidades y/o características similares y que pueden requerir un producto diferente y/o una forma de comunicación diferente. De acuerdo con Kerin et al (2014, p. 228), la segmentación de mercados consiste en dividir a los compradores potenciales en grupos que: tienen necesidades comunes y responden de manera similar a una acción de #[em marketing]. ¿Qué se puede segmentar?: usos, deseos, poder de compra, residencia, actitudes, hábitos de compra.
+            p.mb-4 Es el proceso de dividir un mercado en grupos de clientes potenciales con necesidades y/o características similares y que pueden requerir un producto diferente y/o una forma de comunicación diferente. De acuerdo con Kerin et al. (2014, p. 228), la segmentación de mercados consiste en dividir a los compradores potenciales en grupos que: tienen necesidades comunes y responden de manera similar a una acción de #[em marketing]. ¿Qué se puede segmentar?: usos, deseos, poder de compra, residencia, actitudes, hábitos de compra.
             img.img-a.img-t(src='@/assets/curso/temas/img51.png', alt='')
       .py-3.py-md-4.bg26.px-3(titulo="Mercado meta")
         .row.justify-content-center.p-4

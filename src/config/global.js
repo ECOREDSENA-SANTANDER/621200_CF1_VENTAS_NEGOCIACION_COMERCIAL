@@ -186,7 +186,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/CF1_631101_DU.zip',
+        download: 'downloads/CF1_621200_DU.zip',
       },
       {
         icono: 'fas fa-download',
@@ -344,28 +344,26 @@ export default {
   referencias: [
     {
       referencia:
-        'Arellano, C., R. (2010). <em>Marketing</em> enfoque América Latina. Pearson Prentice Hall.',
+        'Arellano, R. C. (2010). <em>Marketing</em>: enfoque América Latina. Pearson Prentice Hall.',
       link: '',
     },
     {
       referencia:
         'Caro, L. (2019). 7 Técnicas e Instrumentos para la Recolección de Datos. Lifeder.',
-      link: 'https://www.lifeder.com/tecnicas-instrumentos-recoleccion-datos/ ',
+      link: '',
     },
     {
       referencia:
         'Díaz-Bravo, L., Torruco-García, U., Martínez-Hernández, M., y Varela-Ruiz, M. (2013). La entrevista, recurso flexible y dinámico.',
-      link:
-        'http://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S2007-50572013000300009',
+      link: '',
     },
     {
       referencia:
         'Fano, F. (2015). ¿Qué es estrategia? El pensamiento de Michael E. Porter. Mejora Competitiva.',
-      link:
-        'https://uv.unitec.edu/MarcoestrategicodeempresasMB74101/lectura/S101/3/',
+      link: '',
     },
     {
-      referencia: 'Goñi, Á., N. (2008). El precio. Pearson Prentice Hall.',
+      referencia: 'Goñi, N. Á. (2008). El precio. Pearson Prentice Hall.',
       link: '',
     },
     {
@@ -375,7 +373,7 @@ export default {
     },
     {
       referencia:
-        'Kerin. H., y Rudelius, W. (2014). <em>Marketing</em>. McGraw Hill Education. 11a Edición.',
+        'Kerin, R. A., Hartley, S. W., y Rudelius, W. (2014). <em>Marketing</em> (11.ª ed.). McGraw Hill Education.',
       link: '',
     },
     {
@@ -389,13 +387,12 @@ export default {
       link: '',
     },
     {
-      referencia: 'Pereda, G (2017). Métodos y técnicas de investigación.',
-      link:
-        'https://es.slideshare.net/guillermopereda/mtodos-y-tcnicas-de-investigacin-79785371',
+      referencia: 'Pereda, G. (2017). Métodos y técnicas de investigación.',
+      link: '',
     },
     {
       referencia: 'QuestioPro. (s.f.). Encuesta.',
-      link: 'https://www.questionpro.com/es/una-encuesta.html#que_es_encuesta',
+      link: '',
     },
     {
       referencia:
@@ -491,9 +488,9 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Andrea Ardila Chaparro',
-          cargo: 'Evaluadora para contenidos inclusivos y accesibles',
-          centro: 'Centro Agroturístico - Regional Santander',
+          nombre: 'Jorge Eduardo Rueda Peña',
+          cargo: 'Evaluador para contenidos inclusivos y accesibles',
+          centro: 'Centro de Comercio y Servicios - Regional Tolima',
         },
       ],
     },

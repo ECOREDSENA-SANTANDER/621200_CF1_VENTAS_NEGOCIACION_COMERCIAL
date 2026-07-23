@@ -283,7 +283,7 @@
                     p.mb-0 Cada esposo (entidad) está casado (relación) con una única esposa (entidad) y viceversa. Es una relación 1:1.
                   li.d-flex.mb-1
                     i.fas.fa-circle-check
-                    p.mb-0 Una factura (entidad) se emite (relación) a un cliente (entidad) y sólo una, pero una cliente puede tener varias facturas emitidas a su nombre. Todas las facturas se emiten a nombre de alguien. Es una relación 1: N.
+                    p.mb-0 Una factura (entidad) se emite (relación) a un cliente (entidad) y solo una, pero un cliente puede tener varias facturas emitidas a su nombre. Todas las facturas se emiten a nombre de alguien. Es una relación 1: N.
                   li.d-flex.mb-1
                     i.fas.fa-circle-check
                     p.mb-0 Un cliente (entidad) puede comprar (relación) varios servicios (entidad) y un servicio puede ser comprado por varios clientes distintos. Es una relación N:M.

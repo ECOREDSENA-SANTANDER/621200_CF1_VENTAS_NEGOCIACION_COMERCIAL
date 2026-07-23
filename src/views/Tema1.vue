@@ -22,7 +22,7 @@
         h2 1.1 Comprender el mercado y al cliente
 
       p.mb-4 Para que una empresa o un emprendimiento tenga probabilidades de éxito y beneficios debe entender las necesidades de los clientes. Para obtener esta información, se debe realizar una investigación del cliente para entregarle los productos mediante la comercialización y el desarrollo de tácticas de venta para los clientes de su mercado sobre la base de una información fiable y precisa.  
-      p.mb-4(data-aos="fade-left") Según QuestiónPro (2021), tener esa información lograda mediante la investigación de mercados permitirá, entre otros aspectos:     
+      p.mb-4(data-aos="fade-left") Según QuestionPro (2021), tener esa información lograda mediante la investigación de mercados permitirá, entre otros aspectos:     
       
       .row.justify-content-center.mb-4
         .col-lg-4.col-md-7.col-7.pe-lg-0.mb-lg-0.mb-4(data-aos="fade-left")
@@ -66,27 +66,27 @@
             li.d-flex
               .lista-ol--cuadro__vineta
                 span 1
-              p.mb-0 #[b Necesidades, deseos y demandas del cliente,] necesidades son los estados de carencia percibida, una  persona necesita alimentarse; mientras que los deseos son la forma que adopta una necesidad humana moldeada por la cultura y la personalidad del individuo. Por ejemplo, esa persona escoge comerse una hamburguesa de McDonald’s o un pollo de Frisby.
+              p.mb-0 #[b Necesidades, deseos y demandas del cliente:] necesidades son los estados de carencia percibida, una  persona necesita alimentarse; mientras que los deseos son la forma que adopta una necesidad humana moldeada por la cultura y la personalidad del individuo. Por ejemplo, esa persona escoge comerse una hamburguesa de McDonald’s o un pollo de Frisby.
             li.d-flex 
               .lista-ol--cuadro__vineta
                 span 2
-              p.mb-0 #[b Demandas son los deseos humanos respaldados por el poder de compra,] esa persona para poder realizar su compra necesita tener dinero y satisfacer su deseo.
+              p.mb-0 #[b Demandas son los deseos humanos respaldados por el poder de compra:] esa persona para poder realizar su compra necesita tener dinero y satisfacer su deseo.
             li.d-flex 
               .lista-ol--cuadro__vineta
                 span 3
-              p.mb-0 #[b Ofertas de mercado,] son una combinación de productos, servicios, información o experiencias que se ofrece a un mercado para satisfacer una necesidad o un deseo.
+              p.mb-0 #[b Ofertas de mercado:] son una combinación de productos, servicios, información o experiencias que se ofrece a un mercado para satisfacer una necesidad o un deseo.
             li.d-flex 
               .lista-ol--cuadro__vineta
                 span 4
-              p.mb-0 #[b Valor y satisfacción del cliente,] la empresa o emprendedor debe entregar productos o servicios que logren cumplir con las expectativas del cliente, acerca  de lo que espera recibir y es capaz de pagar por eso y, así, volver a comprar.
+              p.mb-0 #[b Valor y satisfacción del cliente:] la empresa o emprendedor debe entregar productos o servicios que logren cumplir con las expectativas del cliente, acerca  de lo que espera recibir y es capaz de pagar por eso y, así, volver a comprar.
             li.d-flex 
               .lista-ol--cuadro__vineta
                 span 5
-              p.mb-0 #[b Intercambios y relaciones,] es el acto de obtener de alguien un objeto deseado, ofreciéndole algo a cambio.
+              p.mb-0 #[b Intercambios y relaciones:] es el acto de obtener de alguien un objeto deseado, ofreciéndole algo a cambio.
             li.d-flex.mb-4
               .lista-ol--cuadro__vineta
                 span 6
-              p.mb-0 #[b Mercados,] corresponde al conjunto de todos los compradores reales y potenciales de un producto o servicio.
+              p.mb-0 #[b Mercados:] corresponde al conjunto de todos los compradores reales y potenciales de un producto o servicio.
         .col-lg-4.col-md-7.col-7.mb-4
           img.img-a.img-t(src='@/assets/curso/temas/img3.png', alt='tema1')
       
@@ -250,7 +250,7 @@
                 .bloque-texto-b.color-secundario.p-4
                   .bloque-texto-b__texto.ps-3
                     i.fas.fa-quote-left
-                    p.mb-0 el punto en el que se iguala el valor monetario de un producto para el comprador con el valor de realizar la transacción para el vendedor (p. 201).
+                    p.mb-0 El punto en el que se iguala el valor monetario de un producto para el comprador con el valor de realizar la transacción para el vendedor (p. 201).
                     i.fas.fa-quote-right
                 p.mb-0 La gran mayoría de productos tiene libertad de precios y estos se definen por acción de la oferta y la demanda, otros son controlados por el Gobierno, como los servicios de energía, agua, el transporte público o algunas drogas medicinales. 
 
@@ -324,7 +324,7 @@
                   .row.justify-content-center
                     .col-lg-7.col-md-12.mb-4.mb-md-0(data-aos="fade-left")
                       h4.mb-4(data-aos="fade-right") Importancia del precio
-                      p.mb-4(data-aos="fade-left") El precio tiene un significado importante en el desarrollo económico de las empresas y las personas. Para la economía influye en todas las actividades que aportan al Producto Interno Bruto (PIB), para las empresas es el principal medio para lograr la rentabilidad propuesta. El precio debe ser lo suficientemente atractivo para que el cliente lo acepte, y debe generar suficiente dinero en ventas para pagar lo que costo desarrollar, producir y comercializar el producto, y debe generar una ganancia para la empresa (Karin Hartley & Rudellus 2014, p. 332).
+                      p.mb-4(data-aos="fade-left") El precio tiene un significado importante en el desarrollo económico de las empresas y las personas. Para la economía influye en todas las actividades que aportan al Producto Interno Bruto (PIB), para las empresas es el principal medio para lograr la rentabilidad propuesta. El precio debe ser lo suficientemente atractivo para que el cliente lo acepte, y debe generar suficiente dinero en ventas para pagar lo que costó desarrollar, producir y comercializar el producto, y debe generar una ganancia para la empresa (Kerin, Hartley y Rudelius, 2014, p. 332).
                       p.mb-4(data-aos="fade-right") El precio afecta la utilidad del negocio por cuanto si las ventas suben o bajan se van a reflejar en la operación del negocio para el pago de gastos, y los costos de la materia prima o mercancía que se necesita para la operación de la empresa.
                     .col-lg-5.col-md-12(data-aos="fade-left")
                       .p-3.bg-color-2
@@ -332,19 +332,19 @@
                         p.mb-4 Las utilidades son iguales a los ingresos totales menos los costos totales, esto se puede representar así:
                         .row.justify-content-center
                           .col-lg-5.col-md-6
-                            p.mb-2 UT = IT - CT
-                            p.mb-2 UT: Utilidades totales
-                            p.mb-2 IT: Ingresos totales
-                            p.mb-2 CT: Costos totales
-                            p.mb-2 Donde IT = P.Q
-                            p.mb-2 P = Precio unitario
+                            p.mb-2 UT = IT - CT.
+                            p.mb-2 UT: Utilidades Totales.
+                            p.mb-2 IT: Ingresos Totales.
+                            p.mb-2 CT: Costos Totales.
+                            p.mb-2 Donde IT = P.Q.
+                            p.mb-2 P = Precio unitario.
                           .col-lg-7.col-md-6
-                            p.mb-2 Q = Cantidades vendidas
-                            p.mb-2 CT = CF + CV X Q
-                            p.mb-2 CT: Costos totales
-                            p.mb-2 CF: Costos fijos totales
-                            p.mb-2 CV: Costo variable
-                            p.mb-2 Q: Cantidades vendidas
+                            p.mb-2 Q = Cantidades vendidas.
+                            p.mb-2 CT = CF + CV X Q.
+                            p.mb-2 CT: Costos Totales.
+                            p.mb-2 CF: Costos Fijos totales.
+                            p.mb-2 CV: Costo Variable.
+                            p.mb-2 Q: Cantidades vendidas.
               .row.justify-content-center.align-items-center.mb-4(titulo="Indicaciones")
                 .col-lg-11
                   h4.mb-4(data-aos="fade-right") Indicaciones para la producción
@@ -367,7 +367,7 @@
                         li.d-flex.mb-1
                           .lista-ol--cuadro__vineta
                             span 4
-                          p.mb-0 Realice un análisis de su capacidad de producción al 90% para estimar la cantidad máxima de vender y posibilidad de competir.
+                          p.mb-0 Realice un análisis de su capacidad de producción al 90 % para estimar la cantidad máxima de vender y posibilidad de competir.
                         li.d-flex.mb-1
                           .lista-ol--cuadro__vineta
                             span 5
@@ -391,13 +391,13 @@
                         ul.lista-ul
                           li.d-flex.mb-2
                             i.fas.fa-circle-check
-                            p.mb-0 Precio de desnatado
+                            p.mb-0 Precio de desnatado.
                           li.d-flex.mb-2
                             i.fas.fa-circle-check
-                            p.mb-0 Precio de penetración
+                            p.mb-0 Precio de penetración.
                           li.d-flex.mb-2
                             i.fas.fa-circle-check
-                            p.mb-0 Precio de #[em statu quo]
+                            p.mb-0 Precio de #[em statu quo].
               .row.justify-content-center.align-items-center.mb-4(titulo="Desnatado")
                 .col-lg-11
                   .row.justify-content-center
@@ -426,7 +426,7 @@
                   h4.mb-4 Otras tácticas que acompañan al precio
                   .row.justify-content-center(data-aos="fade-right")
                     .col-lg-7.col-md-12.mb-4.mb-md-0
-                      p.mb-4(data-aos="fade-right") A lo largo del ciclo de vida del producto, la empresa puede manejar situaciones alrededor del precio para mantener a la cliente que se sientan satisfechos. Hay varias maneras que según Goñi (2008) se puede utilizar, entre ellas:
+                      p.mb-4(data-aos="fade-right") A lo largo del ciclo de vida del producto, la empresa puede manejar situaciones alrededor del precio para mantener a los cliente que se sientan satisfechos. Hay varias maneras que según Goñi (2008) se puede utilizar, entre ellas:
                       ul.lista-ul(data-aos="fade-left")
                         li.d-flex.mb-2
                           i.fas.fa-circle-check
@@ -465,7 +465,7 @@
         
       .row.justify-content-center.align-items-center.mb-4(data-aos="fade-right")
         .col-lg-8
-          p.mb-4 De acuerdo con Arellano (2010)
+          p.mb-4 De acuerdo con Arellano (2010):
           .row.mb-4
             .col-lg-12
               .bloque-texto-b.color-secundario.p-1
@@ -473,7 +473,7 @@
                   i.fas.fa-quote-left
                   p.mb-0(data-aos="fade-right") Son los organismos independientes que se encargan de la tarea de distribución entre la empresa productora y los clientes (p. 341). 
                   i.fas.fa-quote-right
-          p.mb-4 Para Kerin, Hartley y Rudelius (2014) la distribución consiste
+          p.mb-4 Para Kerin, Hartley y Rudelius (2014) la distribución consiste:
           .row.mb-4
             .col-lg-12
               .bloque-texto-b.color-secundario.p-1
@@ -735,7 +735,7 @@
           .titulo-sexto.color-secundario.mb-4
             h5 Figura 9. 
             | Estructura de los canales de distribución
-          img(src="@/assets/curso/temas/img31.png", alt="La figura presenta un diagrama donde se ilustra el siguiente  flujo: materias primas, proveedores, fabricas, centros de distribución, mayoristas - distribuidores, minoristas y cliente final.").img250
+          img(src="@/assets/curso/temas/img31.svg", alt="La figura presenta un diagrama donde se ilustra el siguiente  flujo: materias primas, proveedores, fabricas, centros de distribución, mayoristas - distribuidores, minoristas y cliente final.").img250
           figcaption Nota. Tomada de SENA (2013).
 
       .sub.mb-5(data-aos="fade-right")
@@ -787,7 +787,7 @@
                 p.mb-0 Indicador de cobertura: en bienes mide habitualidad y en servicios mide acceso.
               li.d-flex.mb-1
                 i.fas.fa-circle-check
-                p.mb-0 Indicador de Incidencia: aplica a B&S en el CF y mide habitualidad en el uso (consumidor).
+                p.mb-0 Indicador de incidencia: aplica a B&S en el CF y mide habitualidad en el uso (consumidor).
               li.d-flex.mb-1
                 i.fas.fa-circle-check
                 p.mb-0 Indicador de disponibilidad: aplica a bienes y los canales que los tengan.
