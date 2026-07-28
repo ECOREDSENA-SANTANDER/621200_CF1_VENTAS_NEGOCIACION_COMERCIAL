@@ -481,8 +481,14 @@
                   i.fas.fa-quote-left
                   p.mb-0(data-aos="fade-left") (…) en individuos y empresas que participan en el proceso que permite hacer disponible un bien o servicio para su uso o consumo por los consumidores finales o por los usuarios industriales (p. 392). 
                   i.fas.fa-quote-right
-      
-      .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+      .row.justify-content-center.mb-4
+        .col-sm-12.col-lg-10
+          figure
+            .video
+              iframe(width="560" height="315" src="https://www.youtube.com/embed/WJF5aB-LPA8?si=swdX422GHyPP1Anb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+            figcaption Video: Canales de distribución
+
+      //.row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
         .col-lg-12
           .bg3.p-3
             .row.justify-content-around.align-items-center
@@ -603,10 +609,10 @@
                 h3.mb-4.text-bg-color-2 Flujo de pagos
                 p.text-bg-color-2 Derivado de las transacciones ocasionadas por los flujos anteriores, incluye los pagos y las comisiones por la compra del producto y la realización de las funciones de los intermediarios dentro del canal de distribución.
               .tarjeta.color-acento-con.p-4(x="72.8%" y="10.4%" numero="") 
-                h3.mb-4.text-bg-color-2 Flujo de Información
+                h3.mb-4.text-bg-color-2 Flujo de información
                 p.text-bg-color-2 Refleja la información que circula dentro del canal. Los intermediarios facilitan la comunicación en ambos sentidos, eliminando el desconocimiento que supone la distancia geográfica entre fabricantes y consumidores.
               .tarjeta.color-acento-con.p-4(x="91.5%" y="60.5%" numero="") 
-                h3.mb-4.text-bg-color-2 Flujo de Promoción
+                h3.mb-4.text-bg-color-2 Flujo de promoción
                 p.text-bg-color-2 Los consumidores finales realizan sus pedidos a los intermediarios y éstos a su vez a los fabricantes.
               .tarjeta.color-acento-con.p-4(x="53.4%" y="19.5%" numero="") 
                 h3.mb-4.text-bg-color-2 Flujo físico
@@ -943,8 +949,14 @@
             li.d-flex.mb-0
               i.fas.fa-circle-check
               p.mb-0 #[b #[em Marketing] directo:] conexiones directas con consumidores individuales cuidadosamente seleccionados tanto para obtener una respuesta inmediata como para cultivar relaciones duraderas con los clientes.
-      
-      .row.justify-content-center.align-items-center(data-aos="fade-right")
+      .row.justify-content-center.mb-0
+        .col-sm-12.col-lg-10
+          figure
+            .video
+              iframe(width="560" height="315" src="https://www.youtube.com/embed/BA9xL5-2-Vc?si=DwQr-ch7zOtNWBUk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+            figcaption Video: Comunicación Integral de #[em Marketing] CIM
+
+      //.row.justify-content-center.align-items-center(data-aos="fade-right")
         .col-lg-12
           .bg3.p-3
             .row.justify-content-around.align-items-center

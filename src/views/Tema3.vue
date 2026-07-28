@@ -15,8 +15,16 @@
           .col-lg-8
             .bg-color-2.p-5
               p.mb-0.ps-lg-5 Este punto se refiere a la segmentación de mercados de consumo, la manera de hacerlo es variada, dependiendo mucho del criterio de la empresa. La empresa combina una serie de variables buscando la mejor manera de tener una estructura del mercado a atender. 
-          
-    .row.justify-content-center.align-items-center
+
+    .row.justify-content-center.mb-0
+        .col-sm-12.col-lg-10
+          figure
+            .video
+              iframe(width="560" height="315" src="https://www.youtube.com/embed/NGEz1Bae9rs?si=whR9U1_3YxhqKwok" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+            figcaption Video: Segmentación de mercados
+
+
+    //.row.justify-content-center.align-items-center
       .col-lg-12
         .bg3.p-3
           .row.justify-content-around.align-items-center

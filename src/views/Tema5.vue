@@ -92,7 +92,7 @@
               ul.lista-ul
                 li.d-flex.mb-2
                   i.fas.fa-circle-check
-                  p.mb-0 #[i Microsoft Access]. También conocido como #[i MS Access], es un sistema de gestión de bases de datos (SGBD) incluido en el paquete de programas de Microsoft Office. Igualmente un gestor de datos que recopila información relativa a un asunto o propósito particular, como el seguimiento de pedidos de clientes o el mantenimiento de una colección de música.
+                  p.mb-0 Microsoft Access. También conocido como MS Access, es un sistema de gestión de bases de datos (SGBD) incluido en el paquete de programas de Microsoft Office. Igualmente un gestor de datos que recopila información relativa a un asunto o propósito particular, como el seguimiento de pedidos de clientes o el mantenimiento de una colección de música.
                 li.d-flex.mb-2
                   i.fas.fa-circle-check
                   p.mb-0 Oracle.
