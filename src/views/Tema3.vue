@@ -11,7 +11,7 @@
       .col-lg-9
         .row.justify-content-center.align-items-center
           .col-lg-5.sobr.d-none.d-lg-block
-            img(src="@/assets/curso/temas/img55.svg", alt="alt").img250
+            img(src="@/assets/curso/temas/img55.svg").img250
           .col-lg-8
             .bg-color-2.p-5
               p.mb-0.ps-lg-5 Este punto se refiere a la segmentación de mercados de consumo, la manera de hacerlo es variada, dependiendo mucho del criterio de la empresa. La empresa combina una serie de variables buscando la mejor manera de tener una estructura del mercado a atender. 
@@ -21,7 +21,7 @@
           figure
             .video
               iframe(width="560" height="315" src="https://www.youtube.com/embed/NGEz1Bae9rs?si=whR9U1_3YxhqKwok" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
-            figcaption Video: Segmentación de mercados
+            figcaption Video. Segmentación de mercados
 
 
     //.row.justify-content-center.align-items-center
@@ -60,11 +60,11 @@
                   p Lugar donde vive la gente y que tiene características similares en cuanto a forma de gobierno, cultura, religión, costumbres. Esta segmentación procura dividir el mercado en diferentes áreas geográficas como países, regiones, ciudades, áreas o localidades en las que pueda operar la empresa teniendo en cuenta las necesidades y deseos de los consumidores.
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.d-none.d-lg-block(src='@/assets/curso/temas/img56.svg', alt='')
+                    img.d-none.d-lg-block(src='@/assets/curso/temas/img56.svg')
               .row
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img57.svg', alt='')
+                    img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img57.svg')
                 .col-lg
                   h4.left Demográfica
                   p.left Permite definir el perfil del consumidor de manera objetiva. La segmentación demográfica divide el mercado en segmentos con base en variables como la edad, etapa del ciclo de vida, género, nivel socioeconómico, ingresos, estado civil, ocupación, educación, religión, origen étnico y generación.
@@ -74,11 +74,11 @@
                   p Esta variable divide a los consumidores en diferentes segmentos con base en características como la personalidad, las preferencias de las personas, el estilo de vida o la clase social según el análisis de su conducta. Las personas del mismo grupo demográfico pueden tener características psicográficas muy distintas. Se hace de vital importancia entender los grupos como unidades de estudio para entender su comportamiento de consumo.
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.d-none.d-lg-block(src='@/assets/curso/temas/img58.svg', alt='')
+                    img.d-none.d-lg-block(src='@/assets/curso/temas/img58.svg')
               .row
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img59.svg', alt='')
+                    img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img59.svg')
                 .col-lg
                   h4.left Conductual
                   p.left La variable conductual divide a los compradores en segmentos basados en sus conocimientos, actitudes, usos o respuestas a la utilización de uno o las respuestas frente a un determinado producto. Las empresas utilizan esta segmentación a través de la conducta del consumidor, pues su manera de comprar generaría nuevos segmentos. Se puede segmentar teniendo en cuenta:
@@ -129,7 +129,7 @@
               .col-lg-12
                 p.mb-0(data-aos="fade-right") Debe ser posible atraer los segmentos y servirlos. Quiere decir que si una empresa identifica varios segmentos, debe estar en capacidad de atenderlo o escoger los segmentos a su alcance.
       .col-lg-3.col-md-7.col-7.mb-lg-0(data-aos="fade-right")
-        img(src="@/assets/curso/temas/img60.png", alt="alt").img250
+        img(src="@/assets/curso/temas/img60.png").img250
 
     separador
     #t_3_3.titulo-segundo.mb-4
@@ -155,7 +155,7 @@
           ImagenInfografica.color-acento-contenido
             template(v-slot:imagen)
               figure
-                img(src='@/assets/curso/temas/img61.svg', alt='')
+                img(src='@/assets/curso/temas/img61.svg')
             .tarjeta.color-acento-con.p-4(x="42%" y="1.3%" numero="") 
               h4.mb-4 Mercadeo no diferenciado
               p.mb-0 Mismo producto a todos los consumidores (sin segmentación). La empresa decide llegar con su oferta a todo el mercado, porque la oferta es común a satisfacer las necesidades de todos. Es de resaltar que es fácil que la competencia llegue con un producto diferenciado y lo desplace del mercado.
@@ -201,11 +201,11 @@
                       p.mb-0 Factores demográficos y psicográficos de los encuestados.
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.d-none.d-lg-block(src='@/assets/curso/temas/img62.svg', alt='')
+                    img.d-none.d-lg-block(src='@/assets/curso/temas/img62.svg')
               .row
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img63.svg', alt='')
+                    img.mb-4.d-none.d-lg-block(src='@/assets/curso/temas/img63.svg')
                 .col-lg
                   h4.left Etapa de análisis
                   p.left Identificar los grupos homogéneos pero diferentes a los demás. Donde se:
@@ -222,7 +222,7 @@
                   p Se define cada grupo de acuerdo con sus actitudes, comportamientos, factores demográficos y psicográficos. Aplica los criterios de segmentación y tiene en cuenta sus características.
                 .col-auto
                   figure(data-aos="zoom-in")
-                    img.d-none.d-lg-block(src='@/assets/curso/temas/img64.svg', alt='')
+                    img.d-none.d-lg-block(src='@/assets/curso/temas/img64.svg')
               
 
 </template>

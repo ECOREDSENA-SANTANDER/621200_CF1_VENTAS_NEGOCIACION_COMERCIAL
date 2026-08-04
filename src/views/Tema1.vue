@@ -9,7 +9,7 @@
     
       .row.justify-content-center.align-items-end
         .col-lg-4.col-md-7.col-7.mb-4
-          img.img-a.img-t(src='@/assets/curso/temas/img1.png', alt='tema1')
+          img.img-a.img-t(src='@/assets/curso/temas/img1.png')
         .col-lg-8.col-md-12.col-12.mb-4
           p.mb-4(data-aos="fade-left") El mercadeo o #[em marketing] involucra el cómo hacer coincidir el producto o marca de una empresa con lo que quiere el mercado o los consumidores para, de esta manera, generar ventas y rentabilidad. Esto quiere decir que, de acuerdo con el mercado, la empresa puede modificar el diseño del producto, estructurar precios, promociones, buscar canales para hacer llegar la marca a los clientes, comunicar todos los beneficios y atributos, además de llegar a nuevos consumidores. 
           .cajon.color-secundario.p-4.mb-4
@@ -27,7 +27,7 @@
       .row.justify-content-center.mb-4
         .col-lg-4.col-md-7.col-7.pe-lg-0.mb-lg-0.mb-4(data-aos="fade-left")
           figure
-            img(src='@/assets/curso/temas/img2.png', style="width: 410px", alt='').m-auto
+            img(src='@/assets/curso/temas/img2.png', style="width: 410px").m-auto
         .col-md-12.col-lg-6.bg1.ps-lg-0(data-aos="fade-right")
           .p-4.h-100
             .row.align-items-center.h-100
@@ -88,7 +88,7 @@
                 span 6
               p.mb-0 #[b Mercados:] corresponde al conjunto de todos los compradores reales y potenciales de un producto o servicio.
         .col-lg-4.col-md-7.col-7.mb-4
-          img.img-a.img-t(src='@/assets/curso/temas/img3.png', alt='tema1')
+          img.img-a.img-t(src='@/assets/curso/temas/img3.png')
       
       separador
       #t_1_2.titulo-segundo.mb-4
@@ -113,7 +113,7 @@
       
       .row.align-items-center.mb-5.titulo-icono
         .col-auto.titulo-icono-img
-          img(src='@/assets/curso/temas/bg/1.svg', alt='')
+          img(src='@/assets/curso/temas/bg/1.svg')
         .col
           h3.mb-0.titulo-icono-text.px-0.py-2  Productos, servicios y marcas
       
@@ -126,7 +126,7 @@
       
       .row.justify-content-center.align-items-end.mb-2
         .col-lg-4.col-md-7.col-7.mb-4
-          img.img-a.img-t(src='@/assets/curso/temas/img5.png', alt='tema1')
+          img.img-a.img-t(src='@/assets/curso/temas/img5.png')
         .col-lg-8.col-md-12.col-12.mb-4
           p.mb-4 De acuerdo con Kotler y Armstrong (2012), el producto es:
           .row.mb-4
@@ -144,7 +144,7 @@
       .row.justify-content-center(data-aos="fade-down")
         .col-md-6.col-lg-5.col-12.mb-5
           .tarjeta-avatar
-            img.img-a.img-t.wid(src='@/assets/curso/temas/img6.svg' alt='')
+            img.img-a.img-t.wid(src='@/assets/curso/temas/img6.svg')
             .tarjeta.bg2
               .p-3.my-2.my-md-4.my-lg-5.p-lg-4
                 h4.mb-4.text-center Producto
@@ -181,7 +181,7 @@
       
         .col-md-6.col-lg-5.col-12.mb-5
           .tarjeta-avatar
-            img.img-a.img-t.wid(src='@/assets/curso/temas/img7.svg' alt='')
+            img.img-a.img-t.wid(src='@/assets/curso/temas/img7.svg')
             .tarjeta.bg2
               .p-3.my-2.my-md-4.my-lg-5.p-lg-4
                 h4.mb-4.text-center Servicio
@@ -221,7 +221,7 @@
             h5 Figura 2. 
             | Niveles de producto
           img.img-a.img-t.mb-2(src='@/assets/curso/temas/img8.svg', alt='La figura presenta 3 rectángulos, en el más pequeño se lee producto básico, el rectángulo mediano contiene al pequeño y además se lee producto tangible: nombre de la marca, estilo/diseño, calidad, envase y embalaje; el rectángulo más grande contiene a los otros dos y se lee producto aumentado: instalación, mantenimiento, financiación, entrega, servicio postventa y garantía.')
-          figcaption Nota. Tomada de Santesmases, Valderrey y Sánchez (2014). 
+          ////figcaption Nota. Tomada de Santesmases, Valderrey y Sánchez (2014). 
 
       .row.justify-content-center.align-items-center
         .col-lg-8.col-md-12.col-12.mb-4
@@ -229,19 +229,19 @@
           .cajon.color-secundario.p-4.mb-4
             p.mb-0 En ese sentido, se precisa que los productos de consumo tienen un uso final, mientras que los productos industriales son utilizados para un proceso o para distribuirlo a otros clientes.
         .col-lg-4.col-md-7.col-7.mb-4
-          img.img-a.img-t(src='@/assets/curso/temas/img9.png', alt='tema1')
+          img.img-a.img-t(src='@/assets/curso/temas/img9.png')
 
        
       .row.align-items-center.mb-5.titulo-icono
         .col-auto.titulo-icono-img
-          img(src='@/assets/curso/temas/bg/1.svg', alt='')
+          img(src='@/assets/curso/temas/bg/1.svg')
         .col
           h3.mb-0.titulo-icono-text.px-0.py-2 Fijación de precios
 
       .row.justify-content-center.mb-5
         .col-lg-4.col-md-7.col-7.pe-lg-0.mb-lg-0.mb-4(data-aos="fade-left")
           figure
-            img(src='@/assets/curso/temas/img10.png', style="width: 410px", alt='').m-auto
+            img(src='@/assets/curso/temas/img10.png', style="width: 410px").m-auto
         .col-md-12.col-lg-6.bg1.ps-lg-0(data-aos="fade-right")
           .p-4.h-100
             .row.align-items-center.h-100
@@ -265,7 +265,7 @@
                     .col-lg-7.col-md-12.mb-4.mb-md-0
                       h4.mb-4 Diferentes formas de precio
                       p Cada servicio o producto tiene una manera de fijar el precio de su oferta, aquí algunos ejemplos:
-                    .col-lg-5.col-md-12(alt="La tabla contiene dos columnas, la primera menciona algunos ejemplos de productos o servicios: Alquiler,  pensión, honorarios, pasaje, interés, sueldo, propina, prima, impuesto y comisión; y la segunda columna menciona las actividades en las cuales se pueden fijar los precios: apartamento, colegios, servicios profesionales, transporte, crédito, ejecutivo, mesero, seguro, gobierno, vendedor.")
+                    .col-lg-5.col-md-12
                       .titulo-sexto.color-secundario.mb-4
                         h5 Tabla 1. 
                         | Maneras para fijar un precio
@@ -318,7 +318,7 @@
                         .col-lg-12
                           .p-4
                             img.img-a.img-t(src='@/assets/curso/temas/img11.svg', alt='La grafica presenta la grafica de una línea recta sobre un plano cartesiano, que se crea con puntos donde la cantidad aumenta (eje X), y el precio disminuye (eje Y)')
-                          figcaption Nota. Adaptada de Goñi (2008).
+                          //figcaption Nota. Adaptada de Goñi (2008).
               .row.justify-content-center.align-items-center.mb-4(titulo="Importancia")
                 .col-lg-11
                   .row.justify-content-center
@@ -373,7 +373,7 @@
                             span 5
                           p.mb-0 Si ya completó los cuatro puntos anteriores es momento que le coloque el precio al producto.
                     .col-lg-5.col-md-12
-                      img.img-a.img-t(src='@/assets/curso/temas/img12.svg', alt='')
+                      img.img-a.img-t(src='@/assets/curso/temas/img12.svg')
               .row.justify-content-center.align-items-center.mb-4(titulo="Estrategia")
                 .col-lg-11(data-aos="fade-left")
                   h4.mb-4 Estrategias de precios
@@ -412,7 +412,7 @@
                         .col-lg-12
                           .bg-color-2.p-4
                             img.img-a.img-t(src='@/assets/curso/temas/img13.svg', alt='La grafica presenta la grafica de una línea recta sobre un plano cartesiano, que se crea con puntos donde la cantidad aumenta(eje X), y el precio disminuye(eje Y), ademas se señalan puntos de precio inicial y precio final.')
-                          figcaption Nota. Tomada de Goñi (2008).
+                          //figcaption Nota. Tomada de Goñi (2008).
               .row.justify-content-center.align-items-center.mb-4(titulo="<em>Statu quo</em>")
                 .col-lg-11
                   h4.mb-4 Precio de #[em statu quo]
@@ -420,7 +420,7 @@
                     .col-lg-7.col-md-12.mb-4.mb-md-0
                       p Para fijar el precio de #[em statu quo], por lo general, es un producto que ya tiene presencia en el mercado, por lo que la empresa realiza un chequeo de precios que le permite ver el comportamiento de la competencia y sigue al precio más alto, sin superar a este.
                     .col-lg-5.col-md-12
-                      img.img-a.img-t(src='@/assets/curso/temas/img14.svg', alt='')
+                      img.img-a.img-t(src='@/assets/curso/temas/img14.svg')
               .row.justify-content-center.align-items-center.mb-4(titulo="Otras prácticas")
                 .col-lg-11
                   h4.mb-4 Otras tácticas que acompañan al precio
@@ -447,11 +447,11 @@
                           i.fas.fa-circle-check
                           p.mb-0 Descuento por cupones.
                     .col-lg-5.col-md-12
-                      img.img-a.img-t(src='@/assets/curso/temas/img15.svg', alt='')
+                      img.img-a.img-t(src='@/assets/curso/temas/img15.svg')
 
       .row.align-items-center.mb-5.titulo-icono
         .col-auto.titulo-icono-img
-          img(src='@/assets/curso/temas/bg/1.svg', alt='')
+          img(src='@/assets/curso/temas/bg/1.svg')
         .col
           h3.mb-0.titulo-icono-text.px-0.py-2 Canales de distribución
 
@@ -461,7 +461,7 @@
           .cajon.color-secundario.p-5.mb-4
             p.mb-0 La distribución se encarga de llevar los productos hasta el consumidor final o los usuarios de negocios.
         .col-lg-4.col-md-7.col-7.mb-4
-          img.img-a.img-t(src='@/assets/curso/temas/img16.png', alt='tema1')
+          img.img-a.img-t(src='@/assets/curso/temas/img16.png')
         
       .row.justify-content-center.align-items-center.mb-4(data-aos="fade-right")
         .col-lg-8
@@ -486,7 +486,7 @@
           figure
             .video
               iframe(width="560" height="315" src="https://www.youtube.com/embed/WJF5aB-LPA8?si=swdX422GHyPP1Anb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
-            figcaption Video: Canales de distribución
+            figcaption Video. Canales de distribución
 
       //.row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
         .col-lg-12
@@ -509,7 +509,7 @@
       .row.justify-content-center.mb-4
         .col-lg-4.col-md-6.mb-4(data-aos="fade-right")
           .overflow-hidden.h-100.bg4.p-4
-            img.img-a.img-t.mb-4(src='@/assets/curso/temas/img18.svg', alt='tema1')
+            img.img-a.img-t.mb-4(src='@/assets/curso/temas/img18.svg')
             .row.justify-content-center.mb-3
               .col-12.mb-4
                 .bg5.p-1 
@@ -517,7 +517,7 @@
             p.mb-4.text-center Red de organismos para ejercer la acción de distribución.
         .col-lg-4.col-md-6.mb-4(data-aos="fade-left")
           .overflow-hidden.h-100.bg4.p-4
-            img.img-a.img-t.mb-4(src='@/assets/curso/temas/img19.svg', alt='tema1')
+            img.img-a.img-t.mb-4(src='@/assets/curso/temas/img19.svg')
             .row.justify-content-center.mb-3
               .col-12.mb-4
                 .bg5.p-1 
@@ -525,7 +525,7 @@
             p.mb-4.text-center Relaciones de los miembros con el canal de distribución.
         .col-lg-4.col-md-6.mb-4(data-aos="fade-right")
           .overflow-hidden.h-100.bg4.p-4
-            img.img-a.img-t.mb-4(src='@/assets/curso/temas/img20.svg', alt='tema1')
+            img.img-a.img-t.mb-4(src='@/assets/curso/temas/img20.svg')
             .row.justify-content-center.mb-3
               .col-12.mb-4
                 .bg5.p-1 
@@ -541,7 +541,7 @@
       .row.justify-content-center.align-items-center.mb-3
         .col-7.col-lg-4.col-md-7.mb-4(data-aos="fade-left")
           figure
-            img(src="@/assets/curso/temas/img21.png", alt="alt")
+            img(src="@/assets/curso/temas/img21.png")
         .col-lg-8.mb-4(data-aos="fade-right")
           LineaTiempoD.color-acento-contenido
             p(numero="1" titulo="Intermediario") Toda persona o entidad que media entre el fabricante y los mercados de usuarios finales.
@@ -588,7 +588,7 @@
                         i.fas.fa-circle-check
                         p.mb-0 Otros.
             .col-lg-4.sob.d-none.d-lg-block(data-aos="fade-left")
-              img(src="@/assets/curso/temas/img22.png", alt="alt").img250
+              img(src="@/assets/curso/temas/img22.png").img250
       
       .sub.mb-4(data-aos="fade-right")
         .d-flex.align-items-center.mb-1
@@ -601,7 +601,7 @@
             ImagenInfografica.color-acento-contenido(data-aos="fade-right")
               template(v-slot:imagen)
                 figure
-                  img(src='@/assets/curso/temas/img23.png', alt='')
+                  img(src='@/assets/curso/temas/img23.png')
               .tarjeta.color-acento-con.p-4(x="60.4%" y="51%" numero="") 
                 h3.mb-4.text-bg-color-2 Flujo de propiedad
                 p.text-bg-color-2 Refleja cómo se transmite el título de propiedad de los bienes que son distribuidos; su sentido es descendente, ya que va desde el productor hasta los usuarios finales; no obstante, en algunos casos se transmite el uso del bien, pero no su propiedad, como sería el caso de la reserva de una habitación de hotel.
@@ -651,7 +651,7 @@
       .row.justify-content-center.mb-4
         .col-lg-4.col-md-7.col-7.pe-lg-0.mb-lg-0.mb-4(data-aos="fade-left")
           figure
-            img(src='@/assets/curso/temas/img27.png', style="width: 410px", alt='').m-auto
+            img(src='@/assets/curso/temas/img27.png', style="width: 410px").m-auto
         .col-md-12.col-lg-6.bg1.ps-lg-0(data-aos="fade-right")
           .p-4.h-100
             .row.align-items-center.h-100
@@ -714,7 +714,7 @@
                     i.fas.fa-circle-check
                     p.mb-0 Canales de distribución directa y multicanal.
             .col-lg-4.sob.d-none.d-lg-block(data-aos="fade-right")
-              img(src="@/assets/curso/temas/img29.svg", alt="alt").img250
+              img(src="@/assets/curso/temas/img29.svg").img250
 
       .sub.mb-4(data-aos="fade-right")
         .d-flex.align-items-center.mb-1
@@ -742,7 +742,7 @@
             h5 Figura 9. 
             | Estructura de los canales de distribución
           img(src="@/assets/curso/temas/img31.svg", alt="La figura presenta un diagrama donde se ilustra el siguiente  flujo: materias primas, proveedores, fabricas, centros de distribución, mayoristas - distribuidores, minoristas y cliente final.").img250
-          figcaption Nota. Tomada de SENA (2013).
+          //figcaption Nota. Tomada de SENA (2013).
 
       .sub.mb-5(data-aos="fade-right")
         .d-flex.align-items-center.mb-1
@@ -750,7 +750,7 @@
           
       .row.justify-content-center.align-items-center.mb-0
         .col-lg-4.col-md-7.col-7.mb-4
-          img.img-a.img-t(src='@/assets/curso/temas/img32.png', alt='tema1')
+          img.img-a.img-t(src='@/assets/curso/temas/img32.png')
         .col-lg-8.col-md-12.col-12.mb-4
           p.mb-4(data-aos="fade-left") Las empresas deben definir el número de miembros del canal que utilizarán en cada nivel. De acuerdo con Kotler y Armstrong (2013, p. 335), existen tres estrategias de distribución: intensiva, exclusiva y selectiva:
           ul.lista-ul(data-aos="fade-right")
@@ -770,7 +770,7 @@
             h5 Figura 10. 
             | Estrategias de los canales de distribución
           img(src="@/assets/curso/temas/img33.svg", alt="La figura presenta cuadrados de colores en los que se lee lo siguiente: productos de compra corriente (distribución intensiva), productos de compra reflexiva (distribución selectiva), productos de especialidad (distribución selectiva o exclusiva) y productos no buscados (distribución selectiva o directa).").img250
-          figcaption Nota. Elaboración propia a partir de Baena (2012).
+          //figcaption Nota. Elaboración propia a partir de Baena (2012).
 
       .sub.mb-4(data-aos="fade-right")
         .d-flex.align-items-center.mb-1
@@ -798,11 +798,11 @@
                 i.fas.fa-circle-check
                 p.mb-0 Indicador de disponibilidad: aplica a bienes y los canales que los tengan.
         .col-lg-4.col-md-7.col-7.mb-5
-          img(src='@/assets/curso/temas/img34.png', alt='tema1')
+          img(src='@/assets/curso/temas/img34.png')
 
       .row.align-items-center.mb-5.titulo-icono
         .col-auto.titulo-icono-img
-          img(src='@/assets/curso/temas/bg/1.svg', alt='')
+          img(src='@/assets/curso/temas/bg/1.svg')
         .col
           h3.mb-0.titulo-icono-text.px-0.py-2 Ventas al por mayor y por menor
       
@@ -812,7 +812,7 @@
 
       .row.justify-content-center.align-items-center
         .col-lg-4.col-md-7.col-7.mb-4
-          img(src='@/assets/curso/temas/img35.svg', alt='tema1')
+          img(src='@/assets/curso/temas/img35.svg')
         .col-lg-8.col-md-12.col-12.mb-4
           p.mb-4(data-aos="fade-left") Las dos principales funciones que intermedian en el canal de distribución son las ventas mayoristas y las ventas al por menor o detallistas. Las ventas mayoristas son todas las actividades que intervienen en la venta de bienes y servicios a quienes los compran para revenderlos o darles un uso comercial en compras por volumen. Reciben el nombre de mayoristas a las empresas de distribución que se dedican principalmente a actividades de venta al mayoreo. 
           .bg8.p-4
@@ -909,11 +909,11 @@
                         i.fas.fa-circle-check
                         p.mb-0 Máquinas expendedoras o #[em vending.]
             .col-lg-4.col-md-7.col-7.mb-4
-              img(src='@/assets/curso/temas/img36.png', alt='tema1')
+              img(src='@/assets/curso/temas/img36.png')
       
       .row.align-items-center.mb-5.titulo-icono
         .col-auto.titulo-icono-img
-          img(src='@/assets/curso/temas/bg/1.svg', alt='')
+          img(src='@/assets/curso/temas/bg/1.svg')
         .col
           h3.mb-0.titulo-icono-text.px-0.py-2 Comunicación 
 
@@ -925,13 +925,13 @@
             h5 Figura 11. 
             | Proceso de la comunicación 
           img.mb-4(src="@/assets/curso/temas/img37.svg", alt="La figura presenta un diagrama que describe el  proceso de la comunicación: el emisor emite un mensaje en un código específico, este mensaje es enviado por un canal o medio hasta el receptor, quien recibe el mensaje y lo descodifica, para luego hacer una retroalimentación al emisor. En medio del proceso se tienen en cuento el ruido que puede afectar el proceso.").img250
-          figcaption Nota. Adaptada de Monferrer (2013).
+          //figcaption Nota. Adaptada de Monferrer (2013).
 
       p.mb-4(data-aos="fade-left") Para que la empresa pueda comunicarse con su mercado debe utilizar diversas herramientas que hacen efectivo el mensaje que quiere hacer llegar. Kotler y Armstrong (2014), proponen las siguientes herramientas:
 
       .row.justify-content-center.align-items-center.mb-2(data-aos="fade-right")
         .col-lg-4.col-md-7.col-7.mb-4
-          img(src='@/assets/curso/temas/img38.svg', alt='tema1')
+          img(src='@/assets/curso/temas/img38.svg')
         .col-lg-8.col-md-12.col-12.mb-4
           ul.lista-ul
             li.d-flex.mb-0
@@ -954,7 +954,7 @@
           figure
             .video
               iframe(width="560" height="315" src="https://www.youtube.com/embed/BA9xL5-2-Vc?si=DwQr-ch7zOtNWBUk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
-            figcaption Video: Comunicación Integral de #[em Marketing] CIM
+            figcaption Video. Comunicación Integral de #[em Marketing] CIM
 
       //.row.justify-content-center.align-items-center(data-aos="fade-right")
         .col-lg-12

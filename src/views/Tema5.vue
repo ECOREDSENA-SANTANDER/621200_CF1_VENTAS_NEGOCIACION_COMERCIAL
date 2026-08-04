@@ -13,11 +13,11 @@
         .cajon.color-secundario.p-4
           p.mb-0 Una base de datos es un conjunto de datos estructurado y almacenado de forma sistemática para facilitar su posterior utilización. Igualmente, es una colección organizada de información estructurada, o datos, típicamente almacenados electrónicamente en un sistema de computadora.
       .col-lg-4.col-md-7.col-7.mb-4
-        img.img-a.img-t(src='@/assets/curso/temas/img70.svg', alt='tema1')
+        img.img-a.img-t(src='@/assets/curso/temas/img70.svg')
 
     .row.align-items-center.mb-5.titulo-icono
         .col-auto.titulo-icono-img
-          img(src='@/assets/curso/temas/bg/1.svg', alt='')
+          img(src='@/assets/curso/temas/bg/1.svg')
         .col
           h3.mb-0.titulo-icono-text.px-0.py-2 Tipo de dato (tipo de campo)
     
@@ -27,7 +27,7 @@
       .tarjeta.bg-color-8.p-4
         .row.justify-content-center
           .col-12
-            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img71.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img71.svg')
             .row.justify-content-center
               .col-10.mb-4
                 .bgw.p-1 
@@ -36,7 +36,7 @@
       .tarjeta.bg-color-8.p-4
         .row.justify-content-center
           .col-12
-            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img72.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img72.svg')
             .row.justify-content-center
               .col-10.mb-4
                 .bgw.p-1 
@@ -45,7 +45,7 @@
       .tarjeta.bg-color-8.p-4
         .row.justify-content-center
           .col-12
-            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img73.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img73.svg')
             .row.justify-content-center
               .col-10.mb-4
                 .bgw.p-1 
@@ -54,7 +54,7 @@
       .tarjeta.bg-color-8.p-4
         .row.justify-content-center
           .col-12
-            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img74.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img74.svg')
             .row.justify-content-center
               .col-10.mb-4
                 .bgw.p-1 
@@ -63,7 +63,7 @@
       .tarjeta.bg-color-8.p-4
         .row.justify-content-center
           .col-12
-            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img75.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img75.svg')
             .row.justify-content-center
               .col-10.mb-4
                 .bgw.p-1 
@@ -72,19 +72,19 @@
       .tarjeta.bg-color-8.p-4
         .row.justify-content-center
           .col-12
-            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img76.svg' alt='AvatarTop')
+            img.img-a.img-t.mb-4(data-aos="zoom-in-left")(src='@/assets/curso/temas/img76.svg')
             .row.justify-content-center
               .col-10.mb-4
                 .bgw.p-1 
                   h4.text-center.mb-0 Auto incrementables
             p.text-center(data-aos="fade-right") Son campos numéricos enteros que incrementan en una unidad su valor para cada registro incorporado. Su utilidad resulta: servir de identificador ya que resultan exclusivos de un registro.
     
-    p.mb-5 Las bases de datos más conocidas son:
+    p.mb-5 Los Sistemas de Gestión de Bases de Datos (SGBD) más conocidos son:
 
     .row.justify-content-center
       .col-lg-4.col-md-7.col-7.pe-lg-0.mb-lg-0.mb-4(data-aos="fade-left")
         figure
-          img(src='@/assets/curso/temas/img77.png', style="width: 410px", alt='').m-auto
+          img(src='@/assets/curso/temas/img77.png', style="width: 410px").m-auto
       .col-md-12.col-lg-6.bg1.ps-lg-0(data-aos="fade-right")
         .p-4.h-100
           .row.align-items-center.h-100
@@ -137,7 +137,7 @@
     
     .row.justify-content-center.align-items-center.mb-3
       .col-lg-4.col-md-7.col-7.mb-4
-        img.img-a.img-t(src='@/assets/curso/temas/img79.svg', alt='tema1')
+        img.img-a.img-t(src='@/assets/curso/temas/img79.svg')
       .col-lg-8.col-md-12.col-12.mb-4
         p.mb-4 La estructura de una base de datos está conformada por los elementos, formatos y reglas que organizan la información y permiten su almacenamiento, acceso y gestión de manera eficiente, garantizando la integridad de los datos durante su utilización por el sistema.
         p.mb-4 Las bases de datos permiten almacenar, manipular y organizar los datos, los cuales constituyen la materia prima de cualquier sistema de información.
@@ -157,7 +157,7 @@
             ImagenInfografica.color-acent
               template(v-slot:imagen)
                 figure
-                  img(src='@/assets/curso/temas/img80.svg', alt='')
+                  img(src='@/assets/curso/temas/img80.svg')
               .tarjeta.color-acento-con.p-4(x="91.3%" y="34.2%" numero="") 
                 h3.mb-4 #[em Char]
                 p El tipo de datos #[em CHAR] almacena datos de carácter en un campo de longitud fija. Los datos pueden ser una serie de letras, números y otros caracteres de un solo #[em byte] o varios #[em bytes] que pueden ser utilizados por el juego de códigos del entorno local de la base de datos.
@@ -181,7 +181,7 @@
             .row.justify-content-center.align-items-center.mb-0
               .col-lg-10
                 .titulo-sexto.color-secundario.mb-5
-                  h5 Figura 14. 
+                  h5 Figura 15. 
                   | Estructuras de datos no primitivas: lineales y no lineales
 
                 img(src='@/assets/curso/temas/img81.svg' alt='En la figura se describen estructuras primitivas lineales: las estructuras de datos lineales incluyen pilas, colas y listas ligadas lineales. Estructuras primitivas no lineales: las estructuras de datos no lineales incluyen grafos y arboles.')
@@ -190,7 +190,7 @@
           .col-lg-11
             h3.mb-3 Estructuras de base de datos
             p.mb-4 La principal diferencia entre ambas es que las bases de datos estáticas son de solo lectura y no permiten modificar ni añadir datos una vez almacenados, mientras que las bases de datos dinámicas son mucho más flexibles, ya que permiten insertar, editar, actualizar y eliminar información.
-            img.img-a.img-t(src='@/assets/curso/temas/img82.svg' alt='')
+            img.img-a.img-t(src='@/assets/curso/temas/img82.svg')
       .py-3.py-md-4.bg26.px-3(titulo="Diseño de base de datos")
         .row.justify-content-center.p-4
           .col-lg-11
@@ -198,7 +198,7 @@
             p.mb-0 #[b Diseño conceptual:] consiste en la producción de un esquema conceptual, que es independiente de todas las consideraciones físicas.
             p.mb-4 #[b Diseño lógico:] elimina las construcciones que no se pueden representar en el modelo de base de datos escogido (relacional, orientado a objetos, etc.).
             p.mb-4 El esquema lógico se traduce en un esquema físico para el SGBD escogido. Considera las estructuras de almacenamiento y los métodos de acceso necesarios para proporcionar un acceso eficiente a la base de datos de una memoria secundaria. 
-            img.img-a.img-t(src='@/assets/curso/temas/img83.svg' alt='')
+            img.img-a.img-t(src='@/assets/curso/temas/img83.svg')
 
     separador
     #t_5_3.titulo-segundo.mb-4
@@ -216,13 +216,13 @@
                 p Determinar el propósito de la base de datos. Esto le ayudará a prepararse para los pasos restantes.
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img84.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img84.svg')
             .row.justify-content-center.align-items-center
               .col-lg-7.mb-4.mb-md-0 
                 p Buscar y organizar la información necesaria. Recopile todos los tipos de información que podría querer registrar en la base de datos, como los nombres de producto y los números de pedido.
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img85.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img85.svg')
             .row.justify-content-center.align-items-center
               .col-lg-7.mb-4.mb-md-0.my-4
                 p.mb-3 #[b Seleccionar la herramienta de gestión de la base de datos.] La administración de una base de datos requiere utilizar un sistema gestor de bases de datos (#[i Database Management System o DBMS]) adecuado a las necesidades del proyecto. Estas herramientas permiten crear, almacenar, consultar, actualizar y eliminar información de manera segura y organizada, además de facilitar el control de acceso, la integridad de los datos y la realización de copias de seguridad.
@@ -247,13 +247,13 @@
 
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img86.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img86.svg')
             .row.justify-content-center.align-items-center
               .col-lg-6.mb-4.mb-md-0 
                 p Convertir los elementos de información en columnas. Decida qué información quiere almacenar en cada tabla. Cada elemento se convierte en un campo y se muestra como una columna en la tabla. Por ejemplo, una tabla de clientes de seguros podría incluir campos como se presenta en la figura.
               .col-lg-6.col-md-12 
                 .titulo-sexto.color-secundario.mb-3
-                  h5 Figura 15. 
+                  h5 Figura 16. 
                   | Campos y tablas
                 figure
                   img.img-a.img-t(src='@/assets/curso/temas/img92.svg', alt='La figura presenta 1 objeto y dos clases (en terminos de programación) con diferentes atributos pero que se relacionan entre si.')
@@ -262,7 +262,7 @@
                 p Especificar las claves principales. Elija la clave principal de cada tabla. La clave principal es una columna que se usa para identificar cada fila; un ejemplo podría ser ID. de producto o ID. de pedido.
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img88.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img88.svg')
             .row.justify-content-center.align-items-center
               .col-lg-7.mb-4.mb-md-0.my-4
                 p Establecer las relaciones de tablas. Busque en cada tabla y decida cómo se relacionan los datos en una tabla con los datos de otras tablas. Agregue campos a las tablas o cree tablas para aclarar las relaciones, según sea necesario.
@@ -270,7 +270,7 @@
                 p.mb-0 La participación es el grado de intervención de una entidad dentro de una relación, no la asociación misma. En el ejemplo anterior los conjuntos de entidades "Factura" y "Cliente" participan en el conjunto de relaciones factura-cliente. El grado de una relación corresponde al número de entidades que participan en ella.
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img90.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img90.svg')
             .row.justify-content-center.align-items-center
               .col-lg-7.mb-4.mb-md-0.my-4
                 p Perfeccionar el diseño. Analice el diseño en busca de errores. Cree las tablas y agregue unos cuantos registros de datos de ejemplo. Compruebe si puede obtener los resultados que quiere de las tablas. Haga algunos ajustes en el diseño, si es necesario. Ejemplos de relaciones que expresan cardinalidad:
@@ -289,13 +289,13 @@
                     p.mb-0 Un cliente (entidad) puede comprar (relación) varios servicios (entidad) y un servicio puede ser comprado por varios clientes distintos. Es una relación N:M.
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img89.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img89.svg')
             .row.justify-content-center.align-items-center
               .col-lg-7.mb-4.mb-md-0 
                 p Aplicar las reglas de normalización. Aplique las reglas de normalización de datos para ver si las tablas están estructuradas correctamente. Haga algunos ajustes en las tablas, si es necesario. La normalización es el proceso de organizar de manera eficiente los datos dentro de una base de datos. Hay que organizar tablas y el establecimiento de relaciones entre ellas según reglas preestablecidas.
               .col-lg-4.col-md-10.mb-4.mb-md-0 
                 figure
-                  img.img-a.img-t(src='@/assets/curso/temas/img91.svg', alt='Texto que describa la imagen')
+                  img.img-a.img-t(src='@/assets/curso/temas/img91.svg')
 
 
 

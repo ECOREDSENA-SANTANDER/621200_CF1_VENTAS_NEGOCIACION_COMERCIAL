@@ -13,7 +13,7 @@
     figure
       .video
         iframe(width="560" height="315" src="https://www.youtube.com/embed/tQdK44jytTk?si=M9RVvaLAAy35a0pw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
-      figcaption Video: Identificación de nichos de mercado introducción
+      figcaption Video. Identificación de nichos de mercado introducción
 
 </template>
 

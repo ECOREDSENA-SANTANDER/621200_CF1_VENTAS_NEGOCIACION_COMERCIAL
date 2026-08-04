@@ -34,12 +34,12 @@
                   .bloque-texto-f__autor.mb-3
                     p.mb-0.text-right.pe-5 (Caro, 2019).
       .col-lg-4.col-md-7.col-7.mb-4
-        img.img-a.img-t(src='@/assets/curso/temas/img65.svg', alt='tema1')
+        img.img-a.img-t(src='@/assets/curso/temas/img65.svg')
 
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-8
         .titulo-sexto.color-secundario.mb-5
-          h5 Figura 13. 
+          h5 Figura 14. 
           | Técnicas de recolección de información
         img.mb-3(src='@/assets/curso/temas/img66.svg', alt='En la figura se presenta un diagrama que enuncia los diferentes métodos para recolectar datos: entrevistas personales, entrevistas telefónicas, cuestionarios, observación, encuestas online, focus group y paneles online.')
         
@@ -70,12 +70,12 @@
         .cajon.color-secundario.p-4
           p.mb-4.my-4 Se determinan los métodos y se escoge el más conveniente a utilizar. Kendall y Kendall (2011, p. 115) aportan dos métodos para la recolección de datos: el interactivo y el intrusivo.
       .col-lg-4.col-md-7.col-7.mb-4
-        img.img-a.img-t(src='@/assets/curso/temas/img67.png', alt='tema1')
+        img.img-a.img-t(src='@/assets/curso/temas/img67.png')
 
     .row.justify-content-center
       .col-lg-6.col-md-6.mb-4
         .overflow-hidden.h-100.bg-color-5.p-4.br-20
-          img.img-a.img-t.mb-4(src='@/assets/curso/temas/img68.svg', alt='tema2')
+          img.img-a.img-t.mb-4(src='@/assets/curso/temas/img68.svg')
           .row.justify-content-center.mb-3
             .col-12.mb-4
               .bg5.p-1 
@@ -83,7 +83,7 @@
           p.mb-4.text-center Consiste en tener contacto con alguien, este método se propone utilizar herramientas básicas como: entrevista, cuestionarios y talleres de trabajo de JAD (diseño conjunto de aplicaciones), este último demanda cierta especialización. 
       .col-lg-6.col-md-6.mb-4
         .overflow-hidden.h-100.bg-color-6.p-4.br-20
-          img.img-a.img-t.mb-4(src='@/assets/curso/temas/img69.svg', alt='tema2')
+          img.img-a.img-t.mb-4(src='@/assets/curso/temas/img69.svg')
           .row.justify-content-center.mb-3
             .col-12.mb-4
               .bg-color-7.p-1 
